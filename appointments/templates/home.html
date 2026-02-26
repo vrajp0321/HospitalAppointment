@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management System</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f7fc;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(90deg, #1e3a8a, #2563eb);
+            padding: 15px 40px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar h2 {
+            margin: 0;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            background: rgba(255,255,255,0.15);
+            padding: 8px 15px;
+            border-radius: 6px;
+        }
+
+        .navbar a:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: #1e3a8a;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #555;
+            margin-top: 10px;
+        }
+
+        /* Dashboard Cards */
+        .dashboard {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 50px 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 260px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card i {
+            font-size: 40px;
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+            color: #1e3a8a;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 15px;
+            background: #1e3a8a;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .card a:hover {
+            background: #2563eb;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e3a8a;
+            color: white;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>🏥 Hospital Management System</h2>
+        <a href="/admin/">Admin Login</a>
+    </div>
+
+    <div class="hero">
+        <h1>Welcome to Hospital Appointment System</h1>
+        <p>Professional Healthcare Management Platform</p>
+    </div>
+
+    <div class="dashboard">
+        <div class="card">
+            <i class="fas fa-user-md"></i>
+            <h3>Doctors</h3>
+            <p>Manage hospital doctors and departments.</p>
+            <a href="/admin/appointments/doctor/">Manage</a>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-calendar-check"></i>
+            <h3>Appointments</h3>
+            <p>Schedule and track patient appointments.</p>
+            <a href="/admin/appointments/appointment/">Manage</a>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-users"></i>
+            <h3>Users</h3>
+            <p>Manage system users and permissions.</p>
+            <a href="/admin/auth/user/">Manage</a>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Hospital Management System | All Rights Reserved
+    </footer>
+
+</body>
+</html>
